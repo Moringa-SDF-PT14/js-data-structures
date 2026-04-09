@@ -96,3 +96,34 @@ Array("John", "Lucy", ...) => `array with n slots filled with data`
         fxn => function(current_reduced_value, value, index){
             return
         }
+
+
+## Objects
+
+Object - An entity that has properties and actions that can be performed on them.
+
+Usually store data in key-value format. Each property/action is stored inside its own key (unique)
+
+
+### Some rules with Keys
+
+1. All keys must be string values. (Must follow the rules of variable naming)
+2. If you must violate rule 1, just ensure the key is covered in "".
+
+## String
+
+An array of individual characters => CharSequence
+
+### Properties / Methods
+
+1. length - count number of charactes in text
+2. toUpperCase(), toLowerCase()
+3. includes(param) - true if param exists as part of text, false otherwise
+4. split(param) - chunk string into pieces separated by param
+5. charAt(index) - get character at that index
+6. trim() - removes white spaces from either side of the text
+7. concat(...params) - join two or more strings
+8. indexOf(param) - return the index of the first character of param otherwise -1
+9. repeat(n) - multiply string n times
+10. search(param) - regexp as params
+11. substring() - portion of text
